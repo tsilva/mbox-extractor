@@ -6,6 +6,12 @@
   <!-- repo-tagline:end -->
 </p>
 
+<p align="center">
+  <a href="https://pypi.org/project/mbox-extractor/"><img src="https://img.shields.io/pypi/v/mbox-extractor?label=PyPI" alt="Latest mbox-extractor version on PyPI" /></a>
+  <a href="https://github.com/tsilva/mbox-extractor/blob/main/pyproject.toml"><img src="https://img.shields.io/badge/Python-%E2%89%A53.12-blue" alt="Python 3.12 or newer" /></a>
+  <a href="https://github.com/tsilva/mbox-extractor/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue" alt="MIT license" /></a>
+</p>
+
 Use mbox-extractor to recover attachments from a folder of mailbox exports. It searches subfolders for `.mbox` files and processes the messages locally.
 
 ## Extract attachments
