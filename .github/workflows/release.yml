@@ -60,7 +60,7 @@ jobs:
           enable-cache: "auto"
       - name: Build and verify package artifacts
         if: steps.check-version.outputs.tag_exists == 'false'
-        uses: tsilva/.github/.github/actions/python-release-artifacts@8d641bed8870649b574620247d080acac86c9208
+        uses: tsilva/.github/.github/actions/python-release-artifacts@0fe5660cbfb9aa3b9f701ea30fbdc08b6e043416
 
   release:
     needs: [build]
