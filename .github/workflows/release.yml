@@ -52,7 +52,7 @@ jobs:
           fetch-depth: 0
       - name: Check version
         id: check-version
-        uses: tsilva/.github/.github/actions/check-version@c73183789a39ae9cb2543ae5c3059c8cbe64121a
+        uses: tsilva/.github/.github/actions/check-version@2847031508ac85758de6089ba3f90c90989c29b7
       - uses: tsilva/.github/.github/actions/setup-python-uv@c73183789a39ae9cb2543ae5c3059c8cbe64121a
         if: steps.check-version.outputs.tag_exists == 'false'
         with:
